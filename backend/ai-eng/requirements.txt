@@ -1,0 +1,32 @@
+# Web Framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# AI Orchestration
+langchain
+langchain-community
+langchain-chroma
+deepagents
+
+# Local Inference & Vector DB
+#deepsparse
+chromadb
+sentence-transformers  # For local embeddings
+
+# Utilities
+python-dotenv
+pydantic
+
+# Tools & Search
+duckduckgo-search
+
+# Local Models (Ollama)
+langchain-ollama
+
+# Document Loaders & Processing
+pypdf
+unstructured
+pandas
+
+
