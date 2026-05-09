@@ -23,6 +23,7 @@ duckduckgo-search
 
 # Local Models (Ollama)
 langchain-ollama
+langchain-chroma
 
 # Document Loaders & Processing
 pypdf
